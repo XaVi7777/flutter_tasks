@@ -1,0 +1,299 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776657090126,
+  "projectRoot": "/Users/iskursakov/Documents/projects/kumbel/flutter_tasks",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "lib/features/solve/cart/cart_screen.dart",
+      "accessCount": 4,
+      "lastAccessed": 1776658840442,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/favorites/favorites_screen.dart",
+      "accessCount": 3,
+      "lastAccessed": 1776658052653,
+      "type": "file"
+    },
+    {
+      "path": "test/widget_test.dart",
+      "accessCount": 3,
+      "lastAccessed": 1776658400727,
+      "type": "file"
+    },
+    {
+      "path": "lib/app/router.dart",
+      "accessCount": 3,
+      "lastAccessed": 1776658675329,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 3,
+      "lastAccessed": 1776658691143,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/cart/cart_bloc.dart",
+      "accessCount": 3,
+      "lastAccessed": 1776658826657,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/solve/cart.md",
+      "accessCount": 3,
+      "lastAccessed": 1776658856045,
+      "type": "file"
+    },
+    {
+      "path": "pubspec.yaml",
+      "accessCount": 2,
+      "lastAccessed": 1776657457498,
+      "type": "file"
+    },
+    {
+      "path": "lib/main.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776657493159,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/likes/likes_bloc.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776657819487,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/likes/likes_screen.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658057005,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/menu/menu_screen.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658058230,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/filter/filter_screen.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658061669,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/selection/selection_bloc.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658637071,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/filter/filter_bloc.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658646292,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/theme/theme_bloc.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658662333,
+      "type": "file"
+    },
+    {
+      "path": "lib/app/task_catalog.dart",
+      "accessCount": 2,
+      "lastAccessed": 1776658680549,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/solve/selection.md",
+      "accessCount": 2,
+      "lastAccessed": 1776658714535,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/solve/filter.md",
+      "accessCount": 2,
+      "lastAccessed": 1776658726324,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/solve/theme.md",
+      "accessCount": 2,
+      "lastAccessed": 1776658753165,
+      "type": "file"
+    },
+    {
+      "path": "lib/app/app.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657498809,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/shared/readme_sheet.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657532370,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/shared/task_scaffold.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657538202,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/home/home_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657550428,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/counter/counter_bloc.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657582742,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/counter/counter_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657614003,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/selection/selection_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657635375,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/theme/theme_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657697864,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/timer/timer_bloc.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657718293,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/timer/timer_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657729389,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/login/login_bloc.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657746270,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/login/login_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657757352,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/favorites/favorites_bloc.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657768995,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/discount/discount_bloc.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657840717,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/bugs/discount/discount_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776657855486,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/solve/counter.md",
+      "accessCount": 1,
+      "lastAccessed": 1776657868976,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/bugs/timer.md",
+      "accessCount": 1,
+      "lastAccessed": 1776657943761,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/bugs/login.md",
+      "accessCount": 1,
+      "lastAccessed": 1776657952543,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/bugs/favorites.md",
+      "accessCount": 1,
+      "lastAccessed": 1776657961344,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/bugs/likes.md",
+      "accessCount": 1,
+      "lastAccessed": 1776657970246,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/bugs/discount.md",
+      "accessCount": 1,
+      "lastAccessed": 1776657990263,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/todo/todo_bloc.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776658600577,
+      "type": "file"
+    },
+    {
+      "path": "lib/features/solve/todo/todo_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1776658615000,
+      "type": "file"
+    },
+    {
+      "path": "assets/tasks/solve/todo.md",
+      "accessCount": 1,
+      "lastAccessed": 1776658629597,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
