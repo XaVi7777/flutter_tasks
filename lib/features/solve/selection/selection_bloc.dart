@@ -30,7 +30,5 @@ class SelectionState extends Equatable {
 
 class SelectionBloc extends Bloc<SelectionEvent, SelectionState> {
   SelectionBloc() : super(const SelectionState(selectedIds: {})) {
-    // TODO: реализовать обработчики SelectionToggled и SelectionCleared.
-    // Подсказка: не меняйте Set на месте — собирайте новый через Set<int>.from(...).
   }
 }

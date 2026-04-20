@@ -42,8 +42,6 @@ class FilterState extends Equatable {
 class FilterBloc extends Bloc<FilterEvent, FilterState> {
   FilterBloc()
       : super(const FilterState(query: '', items: allCities)) {
-    // TODO: реализовать обработчик FilterQueryChanged.
-    // Подсказка: приведите запрос и каждую строку к одному регистру,
-    // отфильтруйте список по contains и передайте новое состояние в emit.
+
   }
 }

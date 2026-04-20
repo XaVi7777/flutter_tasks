@@ -50,8 +50,6 @@ class TodoState extends Equatable {
 
 class TodoBloc extends Bloc<TodoEvent, TodoState> {
   TodoBloc() : super(const TodoState(items: [])) {
-    // TODO: реализовать обработчики событий TodoAdded, TodoToggled, TodoRemoved.
-    // Подсказка: для новых id можно использовать DateTime.now().millisecondsSinceEpoch
-    // или счётчик, увеличивающийся при каждом добавлении.
+
   }
 }

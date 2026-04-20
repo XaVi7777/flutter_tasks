@@ -80,13 +80,6 @@ class CartState extends Equatable {
 
 class CartBloc extends Bloc<CartEvent, CartState> {
   CartBloc() : super(const CartState(items: [])) {
-    // TODO: реализовать обработчики CartItemAdded, CartItemRemoved, CartCleared.
-    // Подсказка:
-    //  - для добавления: если CartItem с таким product уже есть — увеличить quantity
-    //    (через copyWith), иначе добавить новый CartItem(quantity: 1) в список.
-    //  - для удаления: уменьшить quantity. Если quantity становится <= 0,
-    //    убрать CartItem из списка полностью.
-    //  - для очистки: передать пустой список.
-    //  Всегда собирайте новый список, не мутируйте state.items.
+
   }
 }

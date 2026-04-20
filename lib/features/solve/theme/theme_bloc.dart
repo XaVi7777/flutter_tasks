@@ -11,8 +11,5 @@ class ThemeToggled extends ThemeEvent {
 
 class ThemeBloc extends Bloc<ThemeEvent, ThemeMode> {
   ThemeBloc() : super(ThemeMode.light) {
-    // TODO: реализовать обработчик ThemeToggled.
-    // Подсказка: по текущему состоянию state (ThemeMode.light или ThemeMode.dark)
-    // вычислите противоположный и передайте его в emit.
   }
 }
