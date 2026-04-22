@@ -46,6 +46,8 @@ class FavoritesState extends Equatable {
 class FavoritesBloc extends Bloc<FavoritesEvent, FavoritesState> {
   FavoritesBloc() : super(const FavoritesState(favorites: [])) {
     on<FavoriteAdded>((event, emit) {
+      final alreadyAdded = state.favorites.any((b) => b.id == event.book.id);
+      if (alreadyAdded) return;
       final next = List<Book>.from(state.favorites)..add(event.book);
       emit(FavoritesState(favorites: next));
     });

@@ -11,7 +11,8 @@ class FavoritesScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return BlocProvider(
       create: (_) => FavoritesBloc(),
-      child: TaskScaffold(
+      child: Builder(
+        builder: (context) => TaskScaffold(
         title: '3. Избранное',
         readmeAsset: 'assets/tasks/bugs/favorites.md',
         body: Column(
@@ -28,22 +29,29 @@ class FavoritesScreen extends StatelessWidget {
                     ),
                   ),
                   Expanded(
-                    child: ListView.separated(
+                    child: BlocBuilder<FavoritesBloc, FavoritesState>(builder: (context, state) {
+                    return ListView.separated(
                       itemCount: library.length,
                       separatorBuilder: (_, _) => const Divider(height: 1),
                       itemBuilder: (_, index) {
                         final book = library[index];
+                        final isFavorite = state.favorites.any((b) => b.id == book.id);
                         return ListTile(
                           title: Text(book.title),
                           subtitle: Text(book.author),
                           trailing: IconButton(
-                            icon: const Icon(Icons.favorite_border),
+                            icon: Icon(
+                              isFavorite ? Icons.favorite : Icons.favorite_border,
+                              color: isFavorite ? Colors.redAccent : null,
+                            ),
                             onPressed: () => context
                                 .read<FavoritesBloc>()
                                 .add(FavoriteAdded(book)),
                           ),
                         );
                       },
+                    );
+                    },
                     ),
                   ),
                 ],
@@ -100,6 +108,7 @@ class FavoritesScreen extends StatelessWidget {
               },
             ),
           ],
+        ),
         ),
       ),
     );
