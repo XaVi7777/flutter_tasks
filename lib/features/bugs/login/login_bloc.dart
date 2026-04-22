@@ -30,7 +30,7 @@ class LoginState extends Equatable {
   final String password;
   final bool submitted;
 
-  bool get isValid => email.isNotEmpty || password.isNotEmpty;
+  bool get isValid => email.isNotEmpty && password.isNotEmpty;
 
   LoginState copyWith({
     String? email,
@@ -61,3 +61,4 @@ class LoginBloc extends Bloc<LoginEvent, LoginState> {
     });
   }
 }
+// можно добавить валидацию email'а (и пароля) + отрисовка ошибок 

@@ -42,6 +42,7 @@ class TimerBloc extends Bloc<TimerEvent, TimerState> {
   TimerBloc()
       : super(const TimerState(seconds: 10, isRunning: false)) {
     on<TimerStarted>((event, emit) {
+      _cancelTicker();
       emit(state.copyWith(isRunning: true));
       _ticker = Timer.periodic(
         const Duration(seconds: 1),
@@ -49,17 +50,20 @@ class TimerBloc extends Bloc<TimerEvent, TimerState> {
       );
     });
     on<TimerStopped>((event, emit) {
+      if (!state.isRunning) return;
+      _cancelTicker();
       emit(state.copyWith(isRunning: false));
     });
     on<TimerReset>((event, emit) {
-      _ticker?.cancel();
+      _cancelTicker();
       emit(const TimerState(seconds: 10, isRunning: false));
     });
     on<_TimerTicked>((event, emit) {
-      if (state.seconds > 0) {
+      if (state.seconds > 1) {
         emit(state.copyWith(seconds: state.seconds - 1));
       } else {
-        emit(state.copyWith(isRunning: false));
+        _cancelTicker();
+        emit(state.copyWith(seconds: 0, isRunning: false));
       }
     });
   }
@@ -68,7 +72,12 @@ class TimerBloc extends Bloc<TimerEvent, TimerState> {
 
   @override
   Future<void> close() {
-    _ticker?.cancel();
+    _cancelTicker();
     return super.close();
   }
+
+  void _cancelTicker() {
+  _ticker?.cancel();
+  _ticker = null;
+}
 }
